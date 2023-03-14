@@ -1,2 +1,2 @@
 # Welcome to the cognition wiki!
-This pageis about my cognitive evolution
+This page is about my cognitive evolution
